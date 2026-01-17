@@ -12,4 +12,4 @@ A bash script to scan networks and discover active hosts using ping.
 chmod +x phoscan.sh
 ./phoscan.sh
 
-Marcnus-dphoton
+
